@@ -13,6 +13,7 @@ Hi! I'm **Benj Federic C. De Leon**, a Computer Engineering student at the Techn
 * **Section:** CPE22S3
 * **T.I.P. Email:** qbfdeleon@tip.edu.ph
 * **GitHub:** @qbfdeleon-code(https://github.com/qbfdeleon-code?tab=repositories)
+* **Personal email:** deleonbenjfederic@gmail.com
 
 ---
 
